@@ -64,9 +64,9 @@
       <header class="h-top"><a class="h-logo" href="#/"><svg class="mark" aria-hidden="true" viewBox="0 0 48 48"><rect x="3" y="3" width="42" height="42" rx="10" fill="#26262E"/><rect x="9" y="9" width="13" height="16" rx="3" fill="#fff"/><rect x="26" y="9" width="13" height="10" rx="3" fill="#fff"/><rect x="26" y="23" width="13" height="16" rx="3" fill="#D9772B"/><rect x="9" y="29" width="13" height="10" rx="3" fill="#fff"/></svg><span>딸깍 학습만화<small>교과서 차시를 만화와 오디오 해설로</small></span></a>
         <nav><a href="#/about">이 사이트에 대해</a></nav></header>
       <section class="h-hero"><div class="mosaic">${pick.map((k, i) => `<img src="${timg(k, (i % 5) + 2)}" alt="">`).join('')}</div>
-        <div class="txt"><h1>딸깍, 한 번이면<br><em>교과서가 만화</em>가 돼요</h1>
-          <p>차시마다 만화 한 편.<br>오디오 해설을 켜면 설명에 맞춰 쪽이 저절로 넘어가요.</p>
-          <div class="cta"><a class="h-btn main" href="#shelf">📚 책장에서 고르기</a><a class="h-btn" href="#how">🎧 오디오 해설이란?</a></div></div></section>
+        <div class="txt"><h1>오늘 배울 내용,<br><em>만화로 먼저</em> 만나요</h1>
+          <p>교과서 차시마다 만화 한 편.<br>오디오 해설을 켜면 설명에 맞춰 쪽이 저절로 넘어가요.</p>
+          <div class="cta"><a class="h-btn main" href="#shelf">📚 책장에서 고르기</a></div></div></section>
       ${last ? `<a class="h-resume" href="#/read/${last.k}"><img src="${timg(last.k, 1)}" alt=""><span><b>이어 보기 · 천재 ${lastB.name}</b><span>${last.u}단원 ${last.n}차시 · ${esc(last.comic)}</span></span><span class="h-btn main go">이어서 보기 →</span></a>` : ''}
       <h2>책 고르기 <small>지금은 천재교과서 ${BOOKS.map(b => b.name).join(' · ')}를 볼 수 있어요</small></h2>
       <div class="h-pick">

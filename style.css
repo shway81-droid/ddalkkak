@@ -199,7 +199,18 @@ a.h-book:hover { transform: translateY(-6px) rotate(-1deg); }
 .h-how b { display: block; margin-top: 10px; font-size: 16px; }
 .h-how p { margin-top: 6px; font-size: 14px; color: var(--gray); line-height: 1.55; }
 .h-foot { margin: 46px 0 30px; color: var(--gray); font-size: 13px; text-align: center; line-height: 1.7; }
-@media (max-width: 560px) { .h-resume img { display: none; } .h-pick label { width: 100%; } }
+/* 좁은 화면: 만화는 위쪽 띠로 보이고 글자 뒤는 가려서 읽기 쉽게 */
+@media (max-width: 860px) {
+  .h-hero .mosaic { grid-template-columns: repeat(3, 1fr); }
+  .h-hero::after { background: linear-gradient(180deg, rgba(247,241,227,.1) 0, rgba(247,241,227,.3) 70px, rgba(247,241,227,.97) 125px); }
+  .h-hero .txt { padding-top: 132px; padding-bottom: 30px; }
+  .h-hero p, .h-resume span { word-break: keep-all; }
+}
+@media (max-width: 560px) {
+  .h-resume img { display: none; } .h-pick label { width: 100%; }
+  .h-logo { font-size: 22px; white-space: nowrap; } .h-logo .mark { width: 40px; height: 40px; } .h-logo small { display: none; }
+  .h-top nav a { display: block; padding: 8px 13px; font-size: 13px; white-space: nowrap; }
+}
 
 /* 첫 화면 버튼(집 아이콘 + 사이트 이름) */
 .home-btn { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px 7px 11px; border-radius: 999px; background: #fff; color: var(--ink); font-weight: 800; font-size: 14px; letter-spacing: -.2px; white-space: nowrap; box-shadow: 0 0 0 1px var(--line), var(--shadow); transition: background .15s, transform .08s; }
