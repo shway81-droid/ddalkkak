@@ -127,7 +127,10 @@ h2.title { font-weight: 800; font-size: clamp(28px, 4vw, 40px); margin-bottom: 2
 
 /* about */
 .about { max-width: 860px; }
-.about li { margin: 0 0 14px 20px; line-height: 1.7; font-size: 17px; }
+.about h3 { margin: 30px 0 10px; font-size: 20px; font-weight: 800; }
+.about p { line-height: 1.7; font-size: 17px; word-break: keep-all; }
+.about li { margin: 0 0 10px 20px; line-height: 1.7; font-size: 17px; word-break: keep-all; }
+.about li b { margin-right: 6px; }
 .about .muted { color: var(--gray); margin-top: 26px; font-size: 14px; }
 
 @media (max-width: 860px) {
