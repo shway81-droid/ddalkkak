@@ -5,6 +5,7 @@
     { id: '5-2', name: '사회 5-2', pub: '천재교과서', data: window.BOOK },
     { id: '6-2', name: '사회 6-2', pub: '천재교과서', data: window.BOOK62 },
     { id: 'ice-6-2', name: '아이스크림 사회 6-2', pub: '아이스크림', data: window.BOOKI62 },   // 차시 키는 'i62-1-05'
+    { id: 'ice-5-2', name: '아이스크림 사회 5-2', pub: '아이스크림', data: window.BOOKI52 },   // 차시 키는 'i52-1-06'
   ].filter(b => b.data && b.data.lessons.length).map(({ data, ...b }) => {
     const lessons = data.lessons.map(l => ({ pages: data.pages, ...l, book: b.id }));
     return { ...b, units: data.units, lessons, total: data.total || lessons.length, done: lessons.length >= (data.total || lessons.length) };
@@ -40,6 +41,7 @@
     { pub: '천재교과서', grade: 5, subj: '사회', term: 2, title: '사회 5-2', book: '5-2', cover: '2-01' },
     { pub: '천재교과서', grade: 6, subj: '사회', term: 2, title: '사회 6-2', book: '6-2', cover: '62-1-08' },
     { pub: '아이스크림', grade: 6, subj: '사회', term: 2, title: '사회 6-2', book: 'ice-6-2', cover: 'i62-1-01' },
+    { pub: '아이스크림', grade: 5, subj: '사회', term: 2, title: '사회 5-2', book: 'ice-5-2', cover: 'i52-1-01' },
     { pub: '천재교과서', grade: 5, subj: '사회', term: 1, title: '사회 5-1' },
     { pub: '천재교과서', grade: 6, subj: '사회', term: 1, title: '사회 6-1' },
     { pub: '천재교과서', grade: 5, subj: '과학', term: 2, title: '과학 5-2' },
