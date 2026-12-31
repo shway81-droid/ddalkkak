@@ -1,0 +1,35 @@
+# 딸깍 학습만화 공개 저장소 — 화면 파일만 둡니다.
+# 제작 자료(원본 PDF·그림 원본·줄거리 글·대본·도구)는 비공개 저장소 comic-book-sa5-2 에 있습니다.
+# 배포(tools/web/deploy.sh)는 허용 목록의 화면 파일만 복사하고, 이 파일은 지우지 않습니다.
+
+# 비밀값
+.env
+.env.*
+*.key
+*.pem
+
+# 운영체제·편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 도구 찌꺼기
+node_modules/
+__pycache__/
+*.pyc
+
+# 제작 중간 산출물 (화면에는 .webp 그림과 .m4a 오디오만 씁니다)
+*.pdf
+*.wav
+*.mp3
+*.psd
+/out/
+/pdf/
+/jpg/
+/tools/
+/data/
+/conversation/
+/_작업/
+CLAUDE.md
